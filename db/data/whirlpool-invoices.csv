@@ -1,0 +1,5 @@
+
+ID,invoiceNumber,customerName,amount,currency,issueDate,dueDate,warningText
+550e8400-e29b-41d4-a716-446655440000,INV-2026-001,Ravi Kumar,1200.50,INR,2026-01-01,2026-01-10,
+6fa459ea-ee8a-3ca4-894e-db77e160355e,INV-2026-002,Anita Sharma,850.00,INR,2026-01-05,2026-01-15,Overdue by 5 days
+9b2c4f5e-6a7d-4c2b-9e8f-1a2b3c4d5e6f,INV-2026-003,John Mathew,450.75,USD,2026-01-10,2026-01-20,
